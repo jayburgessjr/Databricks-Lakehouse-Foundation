@@ -1,0 +1,24 @@
+{
+  "cluster_type": {
+    "type": "fixed",
+    "value": "job"
+  },
+  "spark_version": {
+    "type": "fixed",
+    "value": "14.3.x-scala2.12"
+  },
+  "autoscale.min_workers": {
+    "type": "range",
+    "minValue": 1,
+    "maxValue": 4,
+    "defaultValue": 1
+  },
+  "autoscale.max_workers": {
+    "type": "fixed",
+    "value": 4
+  },
+  "autotermination_minutes": {
+    "type": "fixed",
+    "value": 20
+  }
+}

@@ -1,0 +1,4 @@
+order_id,customer_id,order_value,order_ts,channel
+1,CUST001,120.50,2025-01-01T10:01:00Z,online
+2,CUST002,75.00,2025-01-01T11:15:00Z,store
+3,CUST001,50.00,2025-01-02T09:00:00Z,online
